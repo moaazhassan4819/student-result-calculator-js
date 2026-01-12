@@ -3,12 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Percentage Calculator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>hello world</h1>
 
-    
+    <div class="container">
+        <div class="box1">
+            <h1>Percentage Calculator</h1>
+            <p>Enter your details to calculate result</p>
+
+            <label for="userName"><h2>Full Name</h2> <br>
+                <input type="text" id="userName" placeholder="Enter Your Full Name">
+            </label>
+            <br><br>
+
+            <label for="totalMarks"><h2>TotalMarks</h2><br>
+                <input type="number" id="totalMarks" placeholder="Total Marks">
+            </label>
+            <br><br>
+
+            <label for="obtainedMarks"><h2>ObtainedMarks</h2><br>
+                <input type="number" id="obtainedMarks" placeholder="Obtained Marks">
+            </label>
+            <br><br>
+
+            <button onclick="percentageCalculator()">Calculate Percentage</button>
+        </div>
+        
+        <div class="box2">
+            <div id="result"></div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>

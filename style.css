@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(120deg, #eef5ff, #dbeafe);
+}
+
+.container{
+    margin: 50px 100px;
+    font-family: sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.container .box1{
+    padding: 20px;
+}
+
+.container .box1 h1{
+    font-size: 60px;
+    word-spacing: 10px; 
+}
+
+.container .box1 p{
+    font-size: 26px;
+    color: gray;
+    word-spacing: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.container .box1 input{
+    width: 450px;
+    padding: 12px;
+    font-size: 20px;
+    border: 2px solid skyblue;
+    border-radius: 30px;
+    padding-left: 30px;
+    cursor: pointer;
+
+}
+
+.container button {
+    width: 450px;
+    height: 60px;
+    padding: 8px;
+    font-size: 20px;
+    border: 2px solid transparent;
+    background-color: rgb(66, 145, 177);
+    color: white;
+    border-radius: 30px;
+    padding-left: 30px;
+    margin-top: 20px;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.container button:hover{
+    color: black;
+    background-color: white;
+    border: 2px solid skyblue;
+}
+
+.box2 {
+    width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px 0px 0px 20px;
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    line-height: 1.8;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s ease;
+}
+
+.box2.active {
+    opacity: 1;
+    visibility: visible;
+    animation: slideUp 0.6s ease-out forwards;
+}
+
+.box2 #result h1{
+    word-spacing: 20%;
+}
+
+.box2 #result p{
+    font-size: 18px;
+    color: grey; 
+}
+
+.box2 #result .percentage {
+    font-size: 36px;
+    margin: 15px 0;
+    border: 2px solid transparent;
+    background-color: #2f80ed;
+    color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    align-content: center;
+    text-align: center;
+}
+
+#result .small-box h3{
+    font-size: 26px;
+}
+
+.small-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+#result span {
+    background: #27ae60;
+    font-size: 28px;
+    color: white;
+    display: block; 
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#result .fail {
+    background: #e74c3c; 
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.animate-result {
+    animation: slideUp 0.6s ease-out forwards;
+    display: block;
+}
+
+#result .animate-result-fail{
+    animation: slideUp 0.6s ease-out forwards;
+    display: block;
+    background: #e74c3c; 
+}
+
