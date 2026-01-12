@@ -6,6 +6,7 @@
 // let totalMarks = Number(prompt("Please! Enter your total Marks"));
 // let obtainedMarks = Number(prompt("Please! Enter your Obtained Marks")); 
 
+<<<<<<< HEAD
 // let  percentage = obtainedMarks / totalMarks * 100
 // alert("Your percentage is " + percentage);
 
@@ -60,4 +61,25 @@ function percentageCalculator(){
 
     document.getElementById("result").innerHTML = `<h1>Name: ${userName}</h1>
     <p>You have obtained ${obtainedMarks} marks out of ${totalMarks}. ${result}`
+=======
+let  percentage = obtainedMarks / totalMarks * 100
+alert("Your Percentage is " + percentage + "%");
+
+if(percentage >= 90){
+    alert("Your Name is " + fullName  + "\n " + "Your Father name is " + fatherName +  "\n " + "Class " + className + "\n " + "Your Percentage is " + percentage + "%" + "\n and " + "Your Grade is  A+1");
+}else if(percentage >= 80){
+    alert("Your Name is " + fullName  + "\n " + "Your Father name is " + fatherName +  "\n " + "Class " + className + "\n " + "Your Percentage is " + percentage + "%" + "\n and "  + "Your Grade is  A+");
+}else if(percentage >= 70){
+    alert("Your Name is " + fullName  + "\n " + "Your Father name is " + fatherName +  "\n " + "Class " + className + "\n " + "Your Percentage is " + percentage + "%" + "\n and " + "Your Grade is  A");
+}else if(percentage >= 60){
+    alert("Your Name is " + fullName  + "\n " + "Your Father name is " + fatherName +  "\n " + "Class " + className + "\n " + "Your Percentage is " + percentage + "%" + "\n and " + "Your Grade is  B"); 
+}else if(percentage >= 50){
+    alert("Your Name is " + fullName  + "\n " + "Your Father name is " + fatherName +  "\n " + "Class " + className + "\n " + "Your Percentage is " + percentage + "%" + "\n and " + "Your Grade is  C");
+}else if(percentage >= 40){
+    alert("Your Name is " + fullName  + "\n " + "Your Father name is " + fatherName +  "\n " + "Class " + className + "\n " + "Your Percentage is " + percentage + "%" + "\n and "  + "Your Grade is  D");
+}else if(percentage >= 33){
+    alert("Your Name is " + fullName  + "\n " + "Your Father name is " + fatherName +  "\n " + "Class " + className + "\n " + "Your Percentage is " + percentage + "%" + "\n and "  + "Your Grade is  E");
+}else{
+    alert("You are failed")
+>>>>>>> 4f80308fa093539d09d3a5f13e3067d2ed6a501f
 }
